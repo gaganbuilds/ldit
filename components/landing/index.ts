@@ -1,0 +1,11 @@
+export { HeroSection } from "./HeroSection";
+export { MissionStatementSection } from "./MissionStatementSection";
+export { AboutSection } from "./AboutSection";
+export { WhyJoinSection } from "./WhyJoinSection";
+export { JourneySection } from "./JourneySection";
+export { DomainsSection } from "./DomainsSection";
+export { ProjectsSection } from "./ProjectsSection";
+export { MentorshipSection } from "./MentorshipSection";
+export { EligibilitySection } from "./EligibilitySection";
+export { FaqSection } from "./FaqSection";
+export { FinalCtaSection } from "./FinalCtaSection";
